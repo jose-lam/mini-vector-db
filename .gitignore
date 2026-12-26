@@ -1,0 +1,29 @@
+# Rust / Cargo (incluye artefactos compilados y reportes de Criterion en target/criterion/)
+/target/
+**/*.rs.bk
+*.pdb
+
+# Persistencia local y datasets de prueba (Enseñanzas 3 y 5)
+*.vdb
+*.bin
+/data/
+
+# Python (para scripts/demo_embeddings.py en Enseñanza 5)
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Variables de entorno y secretos
+.env
+.env.*
+
+# Editores e IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
